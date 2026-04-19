@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .DS_Store
 .vscode/
+
+data/
+src/capture_dataset.py
+models/
+assets/

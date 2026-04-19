@@ -1,0 +1,1 @@
+small pet project for computer vision in detecting facial expression. i did not include the files of pictures which i trained it on so it is an untrained model. 
